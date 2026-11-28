@@ -1,0 +1,60 @@
+/* =====================================================================
+   Design tokens. Every colour, font, size and radius in the app comes from
+   here, so a new visual design can be applied by editing this one file.
+   ===================================================================== */
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --bg: #0f1115;
+  --surface: #171a20;
+  --surface-2: #1f232b;
+  --border: #2a2f39;
+  --text: #f2f4f7;
+  --text-muted: #9aa3b2;
+  --text-faint: #6b7383;
+
+  --accent: #c8f169;        /* main action colour */
+  --accent-ink: #11140a;    /* text on accent */
+  --strength: #7db7ff;
+  --cardio: #ff9f6b;
+  --body: #c9a3ff;
+  --good: #6fdc8c;
+  --warn: #ffcc66;
+  --danger: #ff6b6b;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 28px;
+  --text-2xl: 36px;
+
+  --nav-height: 64px;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --surface-2: #eef0f3;
+  --border: #dde1e7;
+  --text: #12151a;
+  --text-muted: #5b6474;
+  --text-faint: #8a93a3;
+  --accent: #3d7a00;
+  --accent-ink: #ffffff;
+  color-scheme: light;
+}
